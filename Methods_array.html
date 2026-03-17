@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="ascending()">Asc. order</button><br>
+    <button onclick="descending()">Desc. order</button><br>
+    <script>
+        var points = [40, 100, 1, 5, 25, 10];
+        document.write(points)
+        document.write("<br>")
+        function ascending() {
+            points.sort(function(a, b){
+                return a - b
+            })
+            document.write(points)
+            document.write("<br>")
+            document.write("<br>")
+           
+
+        }
+         document.write(a)
+         document.write("<br>")
+
+            document.write(b)
+            document.write("<br>")
+
+        function descending() {
+            points.sort(function(a, b){
+                return b - a
+            })
+            document.write(points)
+            document.write("<br>")
+            document.write("<br>")
+        }
+    </script>
+</body>
+</html>
